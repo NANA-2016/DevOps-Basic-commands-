@@ -1,5 +1,27 @@
 # DevOps-Basic-commands-
+1. Introduction
+
+This report documents practical learning activities undertaken using the Ubuntu Linux terminal. The exercises focused on creating and managing files, editing scripts with Nano, changing file permissions, executing Bash scripts, and troubleshooting command-line errors. These activities provide foundational skills for Linux administration and DevOps automation.
 Basic commands 
+
+2. Objectives
+
+Practise basic Linux terminal commands.
+
+Create, inspect and edit files.
+
+Understand file permissions and executable scripts.
+
+Create and run simple Bash scripts.
+
+Recognise and troubleshoot command syntax and permission errors.
+
+Build a foundation for further Bash, Git and DevOps practice.
+3. Practical Activities
+
+### 3.1 File creation and management
+
+The touch command was used to create files such as file2, bashfile2, hello.sh and test.sh. The ls -l command was used to inspect file names, sizes, ownership and permissions. Nano was used to create and edit script contents.
 
 ### 1.  **File Management:** Practice creating (`touch`), copying (`cp`), moving/renaming (`mv`), and deleting (`rm`, `rm -i`, `rm -r`) files and directories. View and search contents using `cat`, `less`, `head`, `tail`, `find`, and `grep`.
 
