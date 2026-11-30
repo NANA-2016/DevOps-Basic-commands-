@@ -328,16 +328,12 @@ The practical exercises provided an introduction to Linux command-line operation
 
 These activities established a foundation for further learning in Bash scripting, Git and GitHub, system administration, and DevOps automation.
 
-## 8. Next Steps
 
-The next stage of learning will focus on Bash scripting concepts, including variables, user input, conditional statements, loops, and functions. I will also practise committing and pushing my scripts to GitHub to maintain a record of my learning and practical projects.
+See the attached photo.
+
+<img width="912" height="796" alt="image" src="https://github.com/user-attachments/assets/6841001f-2c79-4a54-a3c0-1cd39f8a6b54" />
 
 
-A reusable Bash script is demonstrated below with permissions needed . Had a bit of a challange not knowing how to create a bash file 
-
-<img width="805" height="717" alt="image" src="https://github.com/user-attachments/assets/a39edb2b-d9e9-47f7-b99c-34c73d57588e" />
-
-<img width="726" height="437" alt="image" src="https://github.com/user-attachments/assets/3a2fa5a0-54d8-47a5-936c-9fad78df8c74" />
 
 
 
