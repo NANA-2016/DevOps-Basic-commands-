@@ -19,11 +19,7 @@ Recognise and troubleshoot command syntax and permission errors.
 Build a foundation for further Bash, Git and DevOps practice.
 3. Practical Activities
 
-### 3.1 File creation and management
-
-The touch command was used to create files such as file2, bashfile2, hello.sh and test.sh. The ls -l command was used to inspect file names, sizes, ownership and permissions. Nano was used to create and edit script contents.
-
-### 1.  **File Management:** Practice creating (`touch`), copying (`cp`), moving/renaming (`mv`), and deleting (`rm`, `rm -i`, `rm -r`) files and directories. View and search contents using `cat`, `less`, `head`, `tail`, `find`, and `grep`.
+#### 3.1 File creation and management
 
 ### Creating ,moving, copying and removing files  using touch, mv and cp commands 
 
@@ -69,10 +65,10 @@ All these commands have been demonstrated below with the use of a photo attached
 
 <img width="642" height="917" alt="image" src="https://github.com/user-attachments/assets/008d80d3-3560-428a-95ae-d3a3e7202b76" />
 
-
+#### File navigation
 ## Working with cat, less ,find, head, tail commands
 
-The image below shows how the commands above have been used . I will go throught eh commands 1 by 1  explaining how they 
+The image below shows how file exploration has been done  using several commands demonstrated below.the commands  have been used . I will go throught the commands 1 by 1  explaining how they 
 
 have been used 
 
@@ -127,9 +123,7 @@ filename/directory name >.These has been demonstrated by  trying to find the Dir
      
    <img width="585" height="662" alt="image" src="https://github.com/user-attachments/assets/fc45d8f1-7462-424c-960e-b8fef8b157dd" />
 
-### 2.  **Directory Navigation:** Navigate the file system using `pwd` and `cd` (absolute vs. relative paths). Create nested structures with `mkdir -p` and explore standard directories like `/etc`, `/var`, and `/tmp`.
-
-## Working with pwd Command to get an absolute path
+### Working with pwd Command to get an absolute path
 
 The next command <pwd> command is an absolute command that show you where you are at the moment on your terminal using / on the path.
 cd takes you  to the file or directory you want to be in . These is demontarate d by rhe command <cd directoryname./file name as demonstrated in the photo below.
@@ -141,23 +135,30 @@ Playing around with cd command and ls to explore etc, tmp and var files
 
 <img width="745" height="841" alt="image" src="https://github.com/user-attachments/assets/faa6e6da-eac3-4006-94b1-ca1c7a344328" />
 
-### 3.  **System Monitoring and Administration:** Inspect system health using `ps aux`, `top`, `df -h`, `free -m`, and `uptime`. Manage users/groups and configure file permissions and ownership using `chmod`, `chown`, and `sudo`.
+#### Systems file management 
 
-## ps,top df-h  and free-m commands are shown in this images 
+Several commands are used to inspect systems and files health systems . The commands include `ps aux`, `top`, `df -h`, `free -m`, and `uptime`
+
+## ps,top df-h  and free-m commands  
 
 
 <img width="587" height="897" alt="image" src="https://github.com/user-attachments/assets/ebb62c77-c13e-4e03-a22f-08651346c528" />
 
 <img width="550" height="247" alt="image" src="https://github.com/user-attachments/assets/1272d4d5-02d0-4744-9ef0-0e33e852e641" />
-The commands demonstrated above  can be called the monitoring commands.
+
+The commands demonstrated above  are called the monitoring commands.
 
 < ps> is used to display the information about processes one is working on on the terminal.
 
 < free > the memory which is being utilized by the system. With a -h it shows these in human redable state. The <top > 
 
-command is ussed to show more details and the work happening in the system one is working on.
+command is used to show more details and the work happening in the system one is working on.
 
-### .  **Networking Basics:** Verify connectivity and network configuration using `ping`, `ip addr`, and `netstat` or `ss`.
+
+
+### .  **Networking Basics:
+
+To verify connectivity , some commands are used which are: `ping`, `ip addr`, and `netstat` or `ss`.
 
 To check connectivity we csn use <ping> command with thenextension using a certain website to test connetivity for 
 
@@ -170,15 +171,21 @@ Memeory in linux systems.
 <img width="932" height="862" alt="image" src="https://github.com/user-attachments/assets/f736ed70-e98d-4818-99fb-bbba77daa8c7" />
 
 
-### 5.  **Pipes and Redirection:** Practice redirecting output (`>`, `>>`) and errors (`2>`). Chain commands together using pipes (`|`) to filter and process data (e.g., `grep`, `awk`, `sort`, `uniq`).
+### 5.  **Pipes and Redirection:
+
+Here are sample of the commands and the redirections  .
+
+(`>`, `>>`) and errors (`2>`). Chain commands together using pipes (`|`) to filter and process data (e.g., `grep`, `awk`, `sort`, `uniq`).
 
 ## Pipe commands
 
+These commands are used to get a feedback using two or more different commands.
+
 The above commands above have been demonstrated above.
 
-As demonstared above the < awk > command has been demonstrated . The cpmmand in combination with other commands is used to 
+As demonstared above the < awk > command has been demonstrated . The command in combination with other commands is used to 
 
-give a feedback of the command . Hre it has been given the task to print the content of the file.txt1 <awk '{print}' 
+give a feedback of the command . Here it has been given the task to print the content of the file.txt1 <awk '{print}' 
 
 file.txt1 > . The content of the file has then been printed out below these command.
 
@@ -198,17 +205,9 @@ up < ps aux|grep apache
  
  <img width="762" height="850" alt="image" src="https://github.com/user-attachments/assets/77a56fbd-3fce-4e23-b343-c3cf6acae284" />
 
-### 6.  **Shell Scripting:** Write a reusable Bash script that incorporates variables, conditionals, and loops to automate a directory creation and logging task. Ensure the script is executable.
-
- ## step to step formate ob Bash file formulation as 
-
- # Linux and Bash Scripting Practical Report
+ #### Example Bash.file 
 
 ## 1. Introduction
-
-This report documents my practical learning activities in Linux command-line operations and Bash scripting. The exercises involved creating files, editing scripts, managing file permissions, executing Bash scripts, troubleshooting errors, and understanding basic automation.
-
-The practical exercises were completed using the Ubuntu Linux terminal.
 
 ## 2. Objectives
 
