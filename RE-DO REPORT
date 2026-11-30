@@ -1,0 +1,157 @@
+1. Introduction
+
+This report documents practical learning activities undertaken using the Ubuntu Linux terminal. The exercises focused on creating and managing files, editing scripts with Nano, changing file permissions, executing Bash scripts, and troubleshooting command-line errors. These activities provide foundational skills for Linux administration and DevOps automation.
+
+2. Objectives
+
+Practise basic Linux terminal commands.
+
+Create, inspect and edit files.
+
+Understand file permissions and executable scripts.
+
+Create and run simple Bash scripts.
+
+Recognise and troubleshoot command syntax and permission errors.
+
+Build a foundation for further Bash, Git and DevOps practice.
+
+3. Practical Activities
+
+3.1 File creation and management
+
+The touch command was used to create files such as file2, bashfile2, hello.sh and test.sh. The ls -l command was used to inspect file names, sizes, ownership and permissions. Nano was used to create and edit script contents.
+
+3.2 Managing file permissions
+
+An attempt to execute bashfile2 initially returned a Permission denied message because the file did not have execute permission. This was corrected using chmod +x bashfile2. Executable permissions were also applied to hello.sh and test.sh.
+
+chmod +x bashfile2
+
+chmod +x hello.sh
+
+chmod +x test.sh
+
+3.3 Executing Bash scripts
+
+The hello.sh script was run and displayed a welcome message. The test.sh script was also executed successfully and displayed two lines of text. This demonstrated that a script can run a sequence of commands automatically.
+
+Observed output from hello.sh:
+
+Hello, welcome to Linux!
+Today you are learning Bash scripting.
+
+Observed output from test.sh:
+
+Hello there
+What a beautiful day
+
+4. Errors Encountered and Troubleshooting
+
+Error / Issue
+
+Cause
+
+Resolution
+
+Permission denied running ./bashfile2
+
+File lacked executable permission.
+
+Used chmod +x bashfile2.
+
+chmod+x bashfile2: command not found
+
+Missing space between command and option.
+
+Corrected syntax to chmod +x bashfile2.
+
+touch.sh: command not found
+
+Incorrect command syntax.
+
+Used touch test.sh to create the file.
+
+5. Commands Practised
+
+Command
+
+Purpose
+
+ls
+
+List files and directories.
+
+ls -l
+
+Show detailed listing including permissions.
+
+ls -la
+
+Show all files, including hidden files.
+
+cd
+
+Change the current directory.
+
+touch
+
+Create an empty file.
+
+nano
+
+Edit text files in the terminal.
+
+cat
+
+Display file contents.
+
+chmod +x
+
+Add executable permission.
+
+./filename
+
+Execute a file from the current directory.
+
+6. Learning Outcomes
+
+Navigating the Linux filesystem and identifying the current working directory.
+
+Creating and editing files using terminal commands.
+
+Reading file permission indicators and applying executable permissions.
+
+Running Bash scripts and interpreting output.
+
+Troubleshooting common command-line errors.
+
+Recognising the value of scripting for repeatable tasks and automation.
+
+7. Evidence of Practical Work
+
+Screenshots provide evidence of the commands and script outputs observed during the exercises.
+
+
+
+Figure 1. Initial file creation, permission troubleshooting and execution of hello.sh.
+
+
+
+Figure 2. Continued practice, executable permissions and successful execution of test.sh.
+
+8. Conclusion
+
+The exercises provided practical experience with Linux command-line fundamentals and basic Bash scripting. Files were created and edited, executable permissions were applied, and scripts were run successfully. Errors were resolved by correcting command syntax and file permissions. This practice established a foundation for progressing into more advanced scripting and DevOps workflows.
+
+9. Next Steps
+
+Practise Bash variables and user input using read.
+
+Learn conditional statements (if/else) and loops (for/while).
+
+Create reusable scripts for directory creation and logging.
+
+Practise Git add, commit and push to upload work to GitHub.
+
+Continue documenting practical exercises as a learning portfolio.
